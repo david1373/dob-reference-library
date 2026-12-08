@@ -85,6 +85,11 @@ Cited on: Powers stair bulkhead and roof access study (run 31), 2026-11-19.
 Source: .../2022BC_Chapter15_RoofsRooftopsWBwm.pdf
 
 
+### PC_Ch11_Storm_Drainage_2022CC.pdf
+PC Chapter 11, 2022, Storm Drainage, as amended by Local Law 77 of 2023 (effective June 10, 2023). Key: 1101.2 (roofs drain to a storm or combined sewer or an approved place of disposal, per DEP), 1101.7 (roof design for ponding with primary drains blocked), 1106.1 (gutters, leaders and storm drains sized for the 100-year hourly rainfall of 3 in. per hour), Table 1106.3 (vertical leader sizing, e.g. 2 in. = 30 gpm), Table 1106.6 (horizontal gutter sizing by slope, e.g. 1 1/2 x 2 1/2 in. at 1/4 in. per ft = 26 gpm). Read with BC 1503.4 (roof drainage per PC Ch 11) and 1503.4.3 (gutters and exterior leaders noncombustible, corrosion resistant, anchored) in BC Ch 15.
+Cited on: Powers Alt-2 bulkhead roof gutter and leader (prompt 38D, 2026-12-08).
+Source: nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022PC_Chapter11_StormDrainageWBwm.pdf
+
 ### BC_AppD_Fire_Districts_2022CC.pdf
 BC Appendix D, 2022, Fire Districts.
 Key sections: D101.2 (all of Brooklyn, Manhattan and the Bronx are inside the fire districts), D102.1 (new buildings Type I to IV), D102.2.4 (bearing walls, floors, roofs not less than 1 hour unless sprinklered), D103.1 (existing buildings not increased in height or area unless of a permitted type), D105.1 exceptions (item 7: existing one- and two-family dwellings extended up to 25 percent; item 8: wood decks under 600 SF of 2 in. nominal pressure-treated wood; item 9: Type VA dwellings in R2 to R5).
